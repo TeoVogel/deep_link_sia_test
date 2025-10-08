@@ -1,0 +1,15 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\sia]
+@="URL:SIA Protocol"
+"URL Protocol"=""
+
+[HKEY_CLASSES_ROOT\sia\DefaultIcon]
+@="deep_link_sia_test.exe,1"
+
+[HKEY_CLASSES_ROOT\sia\shell]
+
+[HKEY_CLASSES_ROOT\sia\shell\open]
+
+[HKEY_CLASSES_ROOT\sia\shell\open\command]
+@="\"C:\\path\\to\\your\\deep_link_sia_test.exe\" \"%1\""
